@@ -76,7 +76,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       features={[
         {
-          title: "Web Development",          description: "Custom, high-converting websites designed to drive growth.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DBf69E7h9WAlw2JUCQiE4hCJae/responsive-web-design-mockup-on-screens--1778083966430-87754718.png",          imageAlt: "Web Dev"},
+          title: "Web Development",          description: "Custom, high-converting websites designed to drive growth.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DBf69E7h9WAlw2JUCQiE4hCJae/tmp/generare-a-4-out-5-star-review-image-sho-1778087048073-9aeb721d.png",          imageAlt: "Web Dev"},
         {
           title: "Business Automation",          description: "Seamless integrations that save time and reduce manual workload.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DBf69E7h9WAlw2JUCQiE4hCJae/automation-workflows-visual-diagram-digi-1778083975835-46d5d9e2.png",          imageAlt: "Automation"},
         {
