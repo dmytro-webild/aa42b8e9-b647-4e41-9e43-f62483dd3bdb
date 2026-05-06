@@ -11,6 +11,7 @@ import { Open_Sans } from "next/font/google";
 import { Manrope } from "next/font/google";
 import { DM_Sans } from "next/font/google";
 import { Figtree } from "next/font/google";
+import { Public_Sans } from "next/font/google";
 
 
 
@@ -30,8 +31,9 @@ export const metadata: Metadata = {
 
 
 
-const figtree = Figtree({
-  variable: "--font-figtree",
+
+const publicSans = Public_Sans({
+  variable: "--font-public-sans",
   subsets: ["latin"],
 });
 
@@ -43,7 +45,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <ServiceWrapper>
-        <body className={`${figtree.variable} antialiased`}>
+        <body className={`${publicSans.variable} antialiased`}>
           
           {children}
           <script
