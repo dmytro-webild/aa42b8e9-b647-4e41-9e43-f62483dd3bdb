@@ -12,6 +12,7 @@ import { Manrope } from "next/font/google";
 import { DM_Sans } from "next/font/google";
 import { Figtree } from "next/font/google";
 import { Public_Sans } from "next/font/google";
+import { Mulish } from "next/font/google";
 
 
 
@@ -34,12 +35,13 @@ export const metadata: Metadata = {
 
 
 
-const manrope = Manrope({
-  variable: "--font-manrope",
+
+const mulish = Mulish({
+  variable: "--font-mulish",
   subsets: ["latin"],
 });
-const dmSans = DM_Sans({
-  variable: "--font-dm-sans",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
 });
 
@@ -51,7 +53,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <ServiceWrapper>
-        <body className={`${manrope.variable} ${dmSans.variable} antialiased`}>
+        <body className={`${mulish.variable} ${inter.variable} antialiased`}>
           
           {children}
           <script
